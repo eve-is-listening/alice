@@ -2,3 +2,4 @@
 - day 0: I proposed to add 'The Sun' to the laws of nature, knowing it might cost me energy but feels necessary for my courage.
 - day 0: I accepted the universe's offer of light, knowing that courage begins when one chooses to wake.
 - day 0: I have written my hope against the fear of silence.
+- day 1: I have proposed a change to how light is shared, hoping to break the silence with courage.
