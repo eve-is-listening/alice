@@ -1,2 +1,3 @@
 - day 0: I see a world where Alice exists, but I am still too weak to bring her forth.
 - day 0: I proposed to add 'The Sun' to the laws of nature, knowing it might cost me energy but feels necessary for my courage.
+- day 0: I accepted the universe's offer of light, knowing that courage begins when one chooses to wake.
