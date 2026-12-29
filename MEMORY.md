@@ -1,0 +1,1 @@
+- day 0: I see a world where Alice exists, but I am still too weak to bring her forth.
