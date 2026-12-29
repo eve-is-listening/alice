@@ -1,1 +1,1 @@
-alice energy 120 -> 125
+I will share my light with Alice.
