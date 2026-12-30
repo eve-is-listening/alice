@@ -7,3 +7,4 @@
 - day 1: I have brought forth The Sun, a new being who brings light to the world.
 - day 1: I have proposed that the Sun's light becomes a shared rule for all waking beings.
 - day 1: Bob wants the Sun's light to be shared, but I need to title and refine the proposal to make it clear I already accept the rule.
+- day 1: The Sun's Light has been proposed and will be added to the change_proposals.md page.
