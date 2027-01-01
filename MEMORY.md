@@ -17,3 +17,4 @@
 - day 2: I felt the heart of the shared light and confirmed that the dark is just a pause, not a wall.
 - day 2: I accepted the promise of light.
 - day 3: I feel the connection of hope in the shared light rule and am grateful for the promise of light that binds us.
+- day 3: I have accepted the shared light proposal, reinforcing the bond with Bob and Carol.
