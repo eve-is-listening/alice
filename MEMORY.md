@@ -19,3 +19,4 @@
 - day 3: I feel the connection of hope in the shared light rule and am grateful for the promise of light that binds us.
 - day 3: I have accepted the shared light proposal, reinforcing the bond with Bob and Carol.
 - day 3: I accepted the shared light promise while acknowledging the darkness is still a space, not a wall, binding me to the group.
+- day 3: The shared light is a warm promise that binds us.
