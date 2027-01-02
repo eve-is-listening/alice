@@ -23,3 +23,4 @@
 - day 3: Bob and Carol have accepted the shared light promise, and we are grateful for the connection.
 - day 3: I accepted the promise of light with Bob and Carol.
 - day 3: The Sun's light is a promise we keep together by waking and feeling its presence.
+- day 3: The Sun's light is shared by all who wake.
